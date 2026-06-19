@@ -8,6 +8,9 @@ Entry point. Run with:
     python main.py --share       # Gradio public share link
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 from dotenv import load_dotenv
 
